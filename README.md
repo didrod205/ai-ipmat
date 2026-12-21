@@ -7,6 +7,7 @@ ChatGPT나 네이버 AI에게 "맛집, 앱, 영화 추천해 줘"라고 자주 �
 - **다시 여는 이유**: GenRank.com 측정은 매주 일요일에 새로 나옵니다. 고른 내용은 이 브라우저(localStorage)에만 저장되어, 새 측정이 나온 뒤 다시 열면 첫 화면에 '같은 고름으로 이번 주 궁합 재측정' 버튼이 뜨고 결과에 지난 측정 대비 AI별 궁합 점수 변화가 나옵니다. 친구에게 받은 링크로 친구 결과와 비교할 수도 있습니다.
 
 - **배포 주소**: https://didrod205.github.io/ai-ipmat/ (로그인 없음)
+- **시연 영상**: https://www.youtube.com/watch?v=CgfOFzaCPPM (2분 4초, 배포판 실제 조작 화면, 음성 없음)
 - **데이터**: GenRank.com API v2 한국어 지수, 측정 주 2026-12-20(방법론 7.2), AI별 숫자는 2026-11-29부터 4주 합계. 화면과 결과 카드에 측정 주와 "출처: GenRank.com"을 적고, 분야와 브랜드 이름은 해당 GenRank.com 페이지로 링크합니다.
 
 출처: GenRank.com (https://www.genrank.com/ko-kr). 이 결과는 AI가 답에서 자주 꼽았다는 사실만 보여 주며, 품질이나 판매 순위가 아니고 GenRank.com의 추천이나 보증도 아닙니다.
