@@ -130,7 +130,7 @@ function renderQuestion() {
 function tendLine(top) {
   const t = tendencies(state.data, top.model_id);
   if (!t.length) return '';
-  return `<div class="tend"><p class="k">${esc(top.name)}의 경향 (이번 데이터로 계산)</p><p>다른 AI 평균보다 ${t.map(x => `<a href="${entityUrl(x.row.slug)}" target="_blank" rel="noopener">${esc(x.row.name)}</a>(${esc(x.cat.name)})${josa(x.row.name, '를/을').slice(x.row.name.length)} <b>${x.ratio.toFixed(1)}배</b> 자주 꼽음`).join(', ')}.</p></div>`;
+  return `<div class="tend"><p class="k">${esc(top.name)}의 경향 (이번 데이터로 계산)</p><p>다른 AI 평균보다 ${t.map(x => `<a href="${entityUrl(x.row.slug)}" target="_blank" rel="noopener">${esc(x.row.name)}</a>(${esc(x.cat.name)})${josa(x.row.name, '를/을').slice(x.row.name.length)} <b class="nw">${x.ratio.toFixed(1)}배</b> 자주 꼽음`).join(', ')}.</p></div>`;
 }
 
 function aiBar(r, i, top) {
@@ -180,7 +180,7 @@ function renderResult() {
   $app.innerHTML = `${banner()}
   <main class="result">
     <p class="eyebrow">AI 입맛 궁합 결과</p>
-    <h1 class="big">내 입맛은<br><span class="hl">${esc(top.name)}</span>${josa(top.name,'와/과').slice(top.name.length)}<br>가장 닮았어요</h1>
+    <h1 class="big">내 입맛은<br><span class="nw"><span class="hl">${esc(top.name)}</span>${josa(top.name,'와/과').slice(top.name.length)}</span><br>가장 닮았어요</h1>
     <p class="lead">궁합 ${top.score}점. 고른 ${res.answered}개 분야 중 ${top.wins}개에서 ${esc(josa(top.name,'가/이'))} 내가 고른 곳을 다른 AI보다 많이 꼽았어요. 가장 안 맞는 AI는 ${esc(low.name)}(${low.score}점).</p>
     ${tendLine(top)}
     <ol class="bars">${res.ranking.map(aiBar).join('')}</ol>
