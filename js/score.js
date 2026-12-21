@@ -44,3 +44,31 @@ export function overlap(picksA, picksB) {
   }
   return { same, both };
 }
+
+// AI 경향: 이 AI가 다른 AI 평균보다 몇 배 자주 꼽은 브랜드(분야 안 몫 기준, 이 AI 언급 5번 이상만)
+export function tendencies(data, modelId, n = 2) {
+  const out = [];
+  for (const cat of data.categories) {
+    const totals = data.surfaces.map(s => cat.rows.reduce((a, r) => a + (r.cells.find(x => x.model_id === s.model_id)?.mentions || 0), 0));
+    for (const r of cat.rows) {
+      const sh = data.surfaces.map((s, i) => totals[i] > 0 ? (r.cells.find(x => x.model_id === s.model_id)?.mentions || 0) / totals[i] : 0);
+      const idx = data.surfaces.findIndex(s => s.model_id === modelId);
+      const mine = r.cells.find(x => x.model_id === modelId)?.mentions || 0;
+      const others = sh.filter((_, i) => i !== idx); const avg = others.reduce((a, b) => a + b, 0) / others.length;
+      if (mine >= 5 && avg > 0) out.push({ cat, row: r, ratio: sh[idx] / avg, mine });
+    }
+  }
+  return out.sort((a, b) => b.ratio - a.ratio).filter(x => x.ratio >= 1.3).slice(0, n);
+}
+
+// 이번 측정에서 AI끼리 가장 크게 갈린 브랜드(언급 최대와 최소 차이)
+export function biggestSplit(data) {
+  let best = null;
+  for (const cat of data.categories) for (const r of cat.rows) {
+    const m = r.cells.map(c => ({ c, s: data.surfaces.find(x => x.model_id === c.model_id) })).filter(x => x.s);
+    const hi = m.reduce((a, b) => (b.c.mentions > a.c.mentions ? b : a)), lo = m.reduce((a, b) => (b.c.mentions < a.c.mentions ? b : a));
+    const gap = hi.c.mentions - lo.c.mentions;
+    if (!best || gap > best.gap) best = { cat, row: r, hi, lo, gap };
+  }
+  return best;
+}

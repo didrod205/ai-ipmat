@@ -2,6 +2,7 @@
 // 쓰는 법: GENRANK_API_KEY=grk_... node scripts/build-snapshot.mjs
 // 키는 환경변수로만 받는다. 저장소, 화면, 로그에 키를 남기지 않는다.
 // 호출 수: runs 1 + 분야마다 rankings, matrix, citations 3 = 분야 10개면 31건(기본 한도 하루 100건 안).
+// 이용약관 3조(지수 재배포 금지)에 맞게 퀴즈에 필요한 최소 필드만 담는다: 분야마다 상위 8곳의 이름, 순위, 지난 순위, AI별 언급 수, AI별 많이 인용한 도메인 3개.
 // 순위는 일주일에 한 번 바뀌므로 일요일 측정이 끝난 뒤(/runs 가 completed) 한 번만 돌리면 된다.
 
 import { writeFile, readFile } from 'node:fs/promises';
@@ -44,7 +45,7 @@ for (const c of config.categories) {
     const rk = await get(`/categories/${encodeURIComponent(c.key)}/rankings?language=ko&week=${week}&limit=${ROWS}`);
     const mx = await get(`/categories/${encodeURIComponent(c.key)}/matrix?language=ko&limit=${ROWS}`);
     const ct = await get(`/categories/${encodeURIComponent(c.key)}/citations?language=ko&limit=15&urls=0`);
-    surfaces = surfaces || mx.surfaces.map(s => ({ model_id: s.model_id, name: s.name, role: s.role, weight: s.weight }));
+    surfaces = surfaces || mx.surfaces.map(s => ({ model_id: s.model_id, name: s.name }));
     windowInfo = windowInfo || mx.window;
     previousWeek = previousWeek || rk.previous_week;
     methodology = methodology || rk.methodology_version;
@@ -53,7 +54,7 @@ for (const c of config.categories) {
       id: r.id, slug: r.slug, name: r.name, rank: r.rank,
       previous_rank: prev.has(r.id) ? prev.get(r.id).previous_rank : null,
       week_rank: prev.has(r.id) ? prev.get(r.id).rank : null,
-      cells: r.cells.map(x => ({ model_id: x.model_id, trials: x.trials, mentions: x.mentions }))
+      cells: r.cells.map(x => ({ model_id: x.model_id, mentions: x.mentions }))
     }));
     const citations = surfaces.map(s => ({
       model_id: s.model_id,

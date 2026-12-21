@@ -1,5 +1,5 @@
-import { loadIndex, categoryUrl } from './data.js';
-import { compatibility, categoryShares, overlap } from './score.js';
+import { loadIndex, categoryUrl, entityUrl } from './data.js';
+import { compatibility, categoryShares, overlap, tendencies, biggestSplit } from './score.js';
 import { drawCard } from './card.js';
 
 const $app = document.getElementById('app');
@@ -82,11 +82,21 @@ function renderStart() {
     <h1>내 입맛은<br>어느 AI와 닮았을까?</h1>
     <p class="lead">좋아하는 브랜드를 ${d.categories.length}개 분야에서 하나씩 고르면, AI 6곳이 지난 4주 동안 실제로 답에서 꼽은 횟수와 맞춰 나와 가장 닮은 AI를 찾아 드립니다. 다음에 추천을 물을 땐 그 AI에게.</p>
     <div class="chips">${ai}</div>
+    ${splitBlock()}
+    <ol class="catlist">${d.categories.map(c => `<li>${esc(c.name)}</li>`).join('')}</ol>
     ${revisitBlock()}
     ${f ? `<div class="friend">친구 결과가 도착했어요. 친구는 <b>${esc(f.topName || '?')}</b>${f.topName ? josa(f.topName,'와/과').slice(f.topName.length) : '와'} 가장 닮았어요.${f.sameWeek ? ' 나도 해 보고 몇 개가 같은지 비교해 보세요.' : ' (지난 측정 주 결과라 고른 브랜드 비교는 빠집니다.)'}</div>` : ''}
     <button class="primary" data-act="go">${f ? '나도 해 보고 비교하기' : '시작하기'}</button>
     <p class="meta">${d.categories.length}문항, 1분 안팎. 로그인 없음. 고른 내용은 이 브라우저 밖으로 보내지 않습니다.</p>
   </main>${footer()}`;
+}
+
+function splitBlock() {
+  const b = biggestSplit(state.data); if (!b) return '';
+  return `<div class="split"><p class="k">이번 측정에서 AI끼리 가장 크게 갈린 곳</p>
+    <p class="v"><a href="${entityUrl(b.row.slug)}" target="_blank" rel="noopener">${esc(b.row.name)}</a> <small>${esc(b.cat.name)}</small></p>
+    <div class="split-bars"><span><b>${b.hi.c.mentions}번</b>${esc(b.hi.s.name)}</span><span><b>${b.lo.c.mentions}번</b>${esc(b.lo.s.name)}</span></div>
+    <p class="meta">${esc(state.data.meta.window?.from_week || '')}부터 4주 동안 이 브랜드를 답에서 꼽은 횟수. 같은 질문인데 AI마다 이렇게 다릅니다.</p></div>`;
 }
 
 function revisitBlock() {
@@ -115,6 +125,12 @@ function renderQuestion() {
     </div>
     <p class="meta">보기는 GenRank.com ${esc(cat.name)} 분야 상위 ${cat.rows.length}곳(${esc(d.meta.week_start)} 측정), 순서는 섞었습니다.</p>
   </main>`;
+}
+
+function tendLine(top) {
+  const t = tendencies(state.data, top.model_id);
+  if (!t.length) return '';
+  return `<div class="tend"><p class="k">${esc(top.name)}의 경향 (이번 데이터로 계산)</p><p>다른 AI 평균보다 ${t.map(x => `<a href="${entityUrl(x.row.slug)}" target="_blank" rel="noopener">${esc(x.row.name)}</a>(${esc(x.cat.name)})${josa(x.row.name, '를/을').slice(x.row.name.length)} <b>${x.ratio.toFixed(1)}배</b> 자주 꼽음`).join(', ')}.</p></div>`;
 }
 
 function aiBar(r, i, top) {
@@ -154,9 +170,10 @@ function renderResult() {
   const evidence = res.per.map(p => {
     const best = p.cells.reduce((a, b) => (b.rel > a.rel ? b : a));
     const r = p.row;
-    const move = r.previous_rank == null ? '지난 측정과 비교 불가' : r.previous_rank > r.rank ? `지난 측정 ${r.previous_rank}위에서 올라옴` : r.previous_rank < r.rank ? `지난 측정 ${r.previous_rank}위에서 내려옴` : '지난 측정과 같은 순위';
+    const wr = r.week_rank ?? r.rank;
+    const move = r.previous_rank == null ? '지난 측정과 비교 불가' : r.previous_rank > wr ? `지난 측정 ${r.previous_rank}위에서 올라옴` : r.previous_rank < wr ? `지난 측정 ${r.previous_rank}위에서 내려옴` : '지난 측정과 같은 순위';
     const cells = p.cells.map(c => `<span class="cell ${c.model_id === best.model_id ? 'me' : ''}" title="${esc(c.name)}"><em>${esc(c.name)}</em><b>${c.mentions}</b>/${c.total}</span>`).join('');
-    return `<li><div class="ev-h"><a href="${categoryUrl(p.cat.key)}" target="_blank" rel="noopener">${esc(p.cat.name)}</a><span>고른 곳 <b>${esc(r.name)}</b> (이번 측정 ${r.rank}위, ${move})</span></div>
+    return `<li><div class="ev-h"><a href="${categoryUrl(p.cat.key)}" target="_blank" rel="noopener">${esc(p.cat.name)}</a><span>고른 곳 <a class="ent" href="${entityUrl(r.slug)}" target="_blank" rel="noopener"><b>${esc(r.name)}</b></a> (이번 측정 ${r.week_rank ?? r.rank}위, ${move})</span></div>
       <div class="cells">${cells}</div>
       <p class="ev-n">파란 칸: 이 분야에서 고른 곳을 가장 많이 꼽은 AI(${esc(best.name)}). 숫자는 AI가 상위 브랜드를 꼽은 횟수 중 고른 곳이 나온 횟수(4주 합계).</p></li>`;
   }).join('');
@@ -165,6 +182,7 @@ function renderResult() {
     <p class="eyebrow">AI 입맛 궁합 결과</p>
     <h1 class="big">내 입맛은<br><span class="hl">${esc(top.name)}</span>${josa(top.name,'와/과').slice(top.name.length)}<br>가장 닮았어요</h1>
     <p class="lead">궁합 ${top.score}점. 고른 ${res.answered}개 분야 중 ${top.wins}개에서 ${esc(josa(top.name,'가/이'))} 내가 고른 곳을 다른 AI보다 많이 꼽았어요. 가장 안 맞는 AI는 ${esc(low.name)}(${low.score}점).</p>
+    ${tendLine(top)}
     <ol class="bars">${res.ranking.map(aiBar).join('')}</ol>
     <div class="actions">
       <button class="primary" data-act="card">결과 카드 저장하기</button>

@@ -31,6 +31,7 @@ export async function loadIndex() {
       d.meta = d.meta || {};
       d.meta.sample = !!d.meta.sample;
       d.meta.loadedFrom = url;
+      d.surfaces.forEach(s => { s.model = s.name; s.name = displayName(s.model_id, s.name); });
       return d;
     } catch (e) {
       lastErr = e;
@@ -44,4 +45,18 @@ export async function loadIndex() {
 // GenRank.com 카테고리 페이지 주소(출처 링크용)
 export function categoryUrl(key) {
   return 'https://www.genrank.com/ko-kr/c/' + encodeURIComponent(key);
+}
+
+// GenRank.com 사이트가 쓰는 서비스 이름으로 보여 준다(모델 이름은 s.model 에 남김).
+const NAMES = [
+  [/^openai\//, 'ChatGPT'], [/^anthropic\//, 'Claude'], [/gemini/, 'Gemini'],
+  [/naver-ai-overview|naver-ai-briefing/, '네이버 AI 브리핑'], [/naver-ai-mode|naver-ai-tab/, '네이버 AI탭'], [/google-ai-overview/, '구글 AI 개요']
+];
+export function displayName(id, fallback) {
+  for (const [re, n] of NAMES) if (re.test(id)) return n;
+  return fallback;
+}
+
+export function entityUrl(slug) {
+  return 'https://www.genrank.com/ko-kr/e/' + encodeURIComponent(slug);
 }

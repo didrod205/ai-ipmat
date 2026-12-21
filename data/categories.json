@@ -1,15 +1,45 @@
 {
-  "note": "궁합 문항으로 쓰는 분야. 키는 genrank.com/ko-kr/c/<키> 주소에서 확인한 것(2026-12-21). 키를 받은 뒤 /categories?language=ko&q= 로 치킨, 라면, 커피 같은 생활 분야를 찾아 바꿀 수 있다.",
-  "categories": [
-    { "key": "services-restaurant-brands", "name": "외식 프랜차이즈" },
-    { "key": "software-entertainment-videostreaming", "name": "영상 스트리밍 앱" },
-    { "key": "content-film-korean", "name": "한국 영화" },
-    { "key": "content-music-ballad", "name": "발라드 및 R&B" },
-    { "key": "places-travel-attractions", "name": "관광 명소" },
-    { "key": "products-baby-boardgames", "name": "보드게임 및 퍼즐" },
-    { "key": "services-financial-banks", "name": "은행 및 뱅킹" },
-    { "key": "software-ecommerce-platforms", "name": "이커머스 플랫폼" },
-    { "key": "activities-social", "name": "사교 활동" },
-    { "key": "places-travel-mountains", "name": "산 및 등산로" }
-  ]
+ "note": "궁합 문항으로 쓰는 분야. 키는 GenRank.com API /categories?language=ko&q= 로 확인(2026-12-21). 누구나 하나쯤 고를 수 있는 생활 분야로 골랐다.",
+ "categories": [
+  {
+   "key": "services-restaurant-brands",
+   "name": "외식 프랜차이즈"
+  },
+  {
+   "key": "products-food-instant",
+   "name": "라면 및 간편식"
+  },
+  {
+   "key": "places-cafes",
+   "name": "카페 및 베이커리"
+  },
+  {
+   "key": "products-food-snacks",
+   "name": "스낵 및 과자"
+  },
+  {
+   "key": "products-food-frozen",
+   "name": "아이스크림 및 빙과"
+  },
+  {
+   "key": "services-food",
+   "name": "음식 배달 및 밀키트"
+  },
+  {
+   "key": "software-entertainment-videostreaming",
+   "name": "영상 스트리밍 앱"
+  },
+  {
+   "key": "software-entertainment-musicstreaming",
+   "name": "음악 스트리밍 앱"
+  },
+  {
+   "key": "places-travel",
+   "name": "여행지 및 관광"
+  },
+  {
+   "key": "content-film-korean",
+   "name": "한국 영화"
+  }
+ ]
 }

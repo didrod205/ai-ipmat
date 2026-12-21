@@ -25,11 +25,12 @@ export async function drawCard(data, result) {
     g.fillStyle = INK; g.font = '700 38px Pretendard'; g.textAlign = 'right'; g.fillText(String(r.score), W - 80, y + 36); g.textAlign = 'left';
     y += 78;
   }
-  g.fillStyle = LINE; g.fillRect(80, H - 210, W - 160, 2);
+  g.fillStyle = LINE; g.fillRect(80, H - 220, W - 160, 2);
   g.fillStyle = SUB; g.font = '500 30px Pretendard';
   const m = data.meta;
-  g.fillText(`출처: GenRank.com  측정 주 ${m.week_start || ''}, AI별 4주 합계`, 80, H - 150);
-  g.fillText('AI가 답에서 자주 꼽은 횟수로 계산, 품질 순위 아님', 80, H - 105);
+  g.fillText(`출처: GenRank.com  측정 주 ${m.week_start || ''}, AI별 4주 합계`, 80, H - 165);
+  g.fillText('AI가 답에서 자주 꼽은 횟수로 계산, 품질 순위 아님', 80, H - 120);
+  g.fillStyle = INK; g.font = '700 34px Pretendard'; g.fillText('나도 해 보기  didrod205.github.io/ai-ipmat', 80, H - 50);
   if (m.sample) {
     g.save(); g.translate(W / 2, H / 2); g.rotate(-0.35); g.fillStyle = 'rgba(39,71,232,0.12)'; g.font = '800 140px Pretendard'; g.textAlign = 'center'; g.fillText('시험 데이터', 0, 0); g.restore();
   }
