@@ -73,5 +73,10 @@ const out = {
     methodology_version: methodology, generated_at: new Date().toISOString(), calls },
   surfaces, categories
 };
+const strip = o => JSON.stringify({ ...o, meta: { ...o.meta, generated_at: null, calls: null } });
+let prevOut = null;
+try { prevOut = JSON.parse(await readFile(new URL('../data/snapshot.json', import.meta.url), 'utf8')); } catch { }
+if (prevOut && strip(prevOut) === strip(out)) { console.log('바뀐 데이터 없음, 파일 그대로 둠'); process.exit(0); }
+if (!categories.length) { console.error('받은 분야가 없어 파일을 바꾸지 않음'); process.exit(1); }
 await writeFile(new URL('../data/snapshot.json', import.meta.url), JSON.stringify(out));
 console.log('저장 data/snapshot.json, 측정 주', week, '분야', categories.length, '호출', calls);
