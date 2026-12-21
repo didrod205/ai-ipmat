@@ -1,6 +1,6 @@
-import { loadIndex, categoryUrl, entityUrl } from './data.js';
-import { compatibility, categoryShares, overlap, tendencies, biggestSplit } from './score.js';
-import { drawCard } from './card.js';
+import { loadIndex, categoryUrl, entityUrl } from './data.js?v=4';
+import { compatibility, categoryShares, overlap, tendencies, biggestSplit } from './score.js?v=4';
+import { drawCard } from './card.js?v=4';
 
 const $app = document.getElementById('app');
 const state = { data: null, step: 0, picks: {}, order: [], friend: null };
