@@ -105,4 +105,4 @@ a.ent { text-decoration: none; }
 @media (min-width: 900px) { .catlist { grid-template-columns: repeat(5, 1fr); } }
 
 .nw { white-space: nowrap; }
-@media (max-width: 420px) { h1.big { font-size: 40px; } }
+@media (max-width: 420px) { h1.big { font-size: 36px; } }
