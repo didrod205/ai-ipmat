@@ -1,0 +1,4263 @@
+{
+ "meta": {
+  "sample": true,
+  "note": "시험 데이터: GenRank API 응답과 같은 구조로 만든 임의 숫자입니다. 분야 이름과 키만 실제이고 브랜드 이름과 숫자는 가짜입니다.",
+  "week_start": "2026-12-20",
+  "previous_week": "2026-12-13",
+  "window": {
+   "from_week": "2026-11-29",
+   "to_week": "2026-12-20"
+  },
+  "methodology_version": "sample",
+  "generated_at": "2026-12-21T00:00:00+09:00",
+  "source": "GenRank.com"
+ },
+ "surfaces": [
+  {
+   "model_id": "sample-chatgpt",
+   "name": "ChatGPT"
+  },
+  {
+   "model_id": "sample-naver-briefing",
+   "name": "네이버 AI 브리핑"
+  },
+  {
+   "model_id": "sample-naver-aitab",
+   "name": "네이버 AI탭"
+  },
+  {
+   "model_id": "sample-claude",
+   "name": "Claude"
+  },
+  {
+   "model_id": "sample-gemini",
+   "name": "Gemini"
+  },
+  {
+   "model_id": "sample-google-aio",
+   "name": "구글 AI 개요"
+  }
+ ],
+ "categories": [
+  {
+   "key": "services-restaurant-brands",
+   "name": "외식 프랜차이즈",
+   "rows": [
+    {
+     "id": "sample-0-0",
+     "slug": "sample-0-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 187,
+       "mentions": 102
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 121,
+       "mentions": 79
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 178,
+       "mentions": 69
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 122
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 147,
+       "mentions": 65
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 159,
+       "mentions": 64
+      }
+     ]
+    },
+    {
+     "id": "sample-0-1",
+     "slug": "sample-0-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 187,
+       "mentions": 147
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 121,
+       "mentions": 41
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 178,
+       "mentions": 37
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 56
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 147,
+       "mentions": 31
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 159,
+       "mentions": 119
+      }
+     ]
+    },
+    {
+     "id": "sample-0-2",
+     "slug": "sample-0-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 187,
+       "mentions": 23
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 121,
+       "mentions": 41
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 178,
+       "mentions": 42
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 12
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 147,
+       "mentions": 67
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 159,
+       "mentions": 77
+      }
+     ]
+    },
+    {
+     "id": "sample-0-3",
+     "slug": "sample-0-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 187,
+       "mentions": 77
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 121,
+       "mentions": 29
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 178,
+       "mentions": 56
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 9
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 147,
+       "mentions": 31
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 159,
+       "mentions": 69
+      }
+     ]
+    },
+    {
+     "id": "sample-0-4",
+     "slug": "sample-0-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 187,
+       "mentions": 14
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 121,
+       "mentions": 19
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 178,
+       "mentions": 23
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 18
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 147,
+       "mentions": 64
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 159,
+       "mentions": 9
+      }
+     ]
+    },
+    {
+     "id": "sample-0-5",
+     "slug": "sample-0-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 187,
+       "mentions": 51
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 121,
+       "mentions": 36
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 178,
+       "mentions": 40
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 147,
+       "mentions": 38
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 159,
+       "mentions": 47
+      }
+     ]
+    },
+    {
+     "id": "sample-0-6",
+     "slug": "sample-0-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 187,
+       "mentions": 51
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 121,
+       "mentions": 5
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 178,
+       "mentions": 68
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 20
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 147,
+       "mentions": 26
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 159,
+       "mentions": 22
+      }
+     ]
+    },
+    {
+     "id": "sample-0-7",
+     "slug": "sample-0-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 187,
+       "mentions": 38
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 121,
+       "mentions": 4
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 178,
+       "mentions": 25
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 8
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 147,
+       "mentions": 12
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 159,
+       "mentions": 11
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 48
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 26
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 21
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "blog-example.kr",
+       "responses": 49
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 41
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 6
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 26
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 24
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 21
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "news-example.kr",
+       "responses": 58
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 20
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 11
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 55
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 44
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 5
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 44
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 13
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "software-entertainment-videostreaming",
+   "name": "영상 스트리밍 앱",
+   "rows": [
+    {
+     "id": "sample-1-0",
+     "slug": "sample-1-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 163,
+       "mentions": 76
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 189,
+       "mentions": 137
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 141,
+       "mentions": 33
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 101
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 178,
+       "mentions": 107
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 185,
+       "mentions": 72
+      }
+     ]
+    },
+    {
+     "id": "sample-1-1",
+     "slug": "sample-1-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 163,
+       "mentions": 21
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 189,
+       "mentions": 86
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 141,
+       "mentions": 141
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 50
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 178,
+       "mentions": 23
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 185,
+       "mentions": 23
+      }
+     ]
+    },
+    {
+     "id": "sample-1-2",
+     "slug": "sample-1-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 163,
+       "mentions": 17
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 189,
+       "mentions": 84
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 141,
+       "mentions": 16
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 24
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 178,
+       "mentions": 56
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 185,
+       "mentions": 48
+      }
+     ]
+    },
+    {
+     "id": "sample-1-3",
+     "slug": "sample-1-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 163,
+       "mentions": 65
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 189,
+       "mentions": 33
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 141,
+       "mentions": 84
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 47
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 178,
+       "mentions": 86
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 185,
+       "mentions": 35
+      }
+     ]
+    },
+    {
+     "id": "sample-1-4",
+     "slug": "sample-1-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 163,
+       "mentions": 47
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 189,
+       "mentions": 14
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 141,
+       "mentions": 12
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 71
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 178,
+       "mentions": 90
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 185,
+       "mentions": 60
+      }
+     ]
+    },
+    {
+     "id": "sample-1-5",
+     "slug": "sample-1-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 163,
+       "mentions": 25
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 189,
+       "mentions": 35
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 141,
+       "mentions": 38
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 40
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 178,
+       "mentions": 9
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 185,
+       "mentions": 51
+      }
+     ]
+    },
+    {
+     "id": "sample-1-6",
+     "slug": "sample-1-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 7,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 163,
+       "mentions": 36
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 189,
+       "mentions": 41
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 141,
+       "mentions": 58
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 28
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 178,
+       "mentions": 51
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 185,
+       "mentions": 27
+      }
+     ]
+    },
+    {
+     "id": "sample-1-7",
+     "slug": "sample-1-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 6,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 163,
+       "mentions": 16
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 189,
+       "mentions": 24
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 141,
+       "mentions": 43
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 122,
+       "mentions": 9
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 178,
+       "mentions": 48
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 185,
+       "mentions": 46
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "blog-example.kr",
+       "responses": 55
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 45
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 35
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "news-example.kr",
+       "responses": 60
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 46
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 36
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "blog-example.kr",
+       "responses": 35
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 30
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 19
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "shop-example.kr",
+       "responses": 36
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 28
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 8
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "shop-example.kr",
+       "responses": 26
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 20
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 11
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "shop-example.kr",
+       "responses": 51
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 50
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "content-film-korean",
+   "name": "한국 영화",
+   "rows": [
+    {
+     "id": "sample-2-0",
+     "slug": "sample-2-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 168,
+       "mentions": 53
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 150,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 172,
+       "mentions": 101
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 111,
+       "mentions": 76
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 145,
+       "mentions": 112
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 118,
+       "mentions": 43
+      }
+     ]
+    },
+    {
+     "id": "sample-2-1",
+     "slug": "sample-2-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 168,
+       "mentions": 19
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 150,
+       "mentions": 58
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 172,
+       "mentions": 73
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 111,
+       "mentions": 76
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 145,
+       "mentions": 108
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 118,
+       "mentions": 66
+      }
+     ]
+    },
+    {
+     "id": "sample-2-2",
+     "slug": "sample-2-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 168,
+       "mentions": 81
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 150,
+       "mentions": 46
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 172,
+       "mentions": 52
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 111,
+       "mentions": 49
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 145,
+       "mentions": 45
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 118,
+       "mentions": 48
+      }
+     ]
+    },
+    {
+     "id": "sample-2-3",
+     "slug": "sample-2-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 168,
+       "mentions": 66
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 150,
+       "mentions": 30
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 172,
+       "mentions": 45
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 111,
+       "mentions": 82
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 145,
+       "mentions": 106
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 118,
+       "mentions": 51
+      }
+     ]
+    },
+    {
+     "id": "sample-2-4",
+     "slug": "sample-2-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 168,
+       "mentions": 59
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 150,
+       "mentions": 33
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 172,
+       "mentions": 38
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 111,
+       "mentions": 48
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 145,
+       "mentions": 47
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 118,
+       "mentions": 9
+      }
+     ]
+    },
+    {
+     "id": "sample-2-5",
+     "slug": "sample-2-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 168,
+       "mentions": 62
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 150,
+       "mentions": 30
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 172,
+       "mentions": 67
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 111,
+       "mentions": 18
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 145,
+       "mentions": 17
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 118,
+       "mentions": 7
+      }
+     ]
+    },
+    {
+     "id": "sample-2-6",
+     "slug": "sample-2-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 168,
+       "mentions": 8
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 150,
+       "mentions": 19
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 172,
+       "mentions": 30
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 111,
+       "mentions": 28
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 145,
+       "mentions": 26
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 118,
+       "mentions": 35
+      }
+     ]
+    },
+    {
+     "id": "sample-2-7",
+     "slug": "sample-2-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 168,
+       "mentions": 11
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 150,
+       "mentions": 3
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 172,
+       "mentions": 46
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 111,
+       "mentions": 22
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 145,
+       "mentions": 22
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 118,
+       "mentions": 29
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 40
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 21
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 15
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 54
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 22
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 14
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 54
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 45
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 7
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "shop-example.kr",
+       "responses": 47
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 36
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 29
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "news-example.kr",
+       "responses": 41
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 37
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 20
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "shop-example.kr",
+       "responses": 45
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 45
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "content-music-ballad",
+   "name": "발라드 및 R&B",
+   "rows": [
+    {
+     "id": "sample-3-0",
+     "slug": "sample-3-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 118,
+       "mentions": 47
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 170,
+       "mentions": 170
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 209,
+       "mentions": 209
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 174,
+       "mentions": 122
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 114,
+       "mentions": 42
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 146,
+       "mentions": 64
+      }
+     ]
+    },
+    {
+     "id": "sample-3-1",
+     "slug": "sample-3-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 118,
+       "mentions": 16
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 170,
+       "mentions": 79
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 209,
+       "mentions": 85
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 174,
+       "mentions": 43
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 114,
+       "mentions": 14
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 146,
+       "mentions": 85
+      }
+     ]
+    },
+    {
+     "id": "sample-3-2",
+     "slug": "sample-3-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 118,
+       "mentions": 14
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 170,
+       "mentions": 69
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 209,
+       "mentions": 24
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 174,
+       "mentions": 55
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 114,
+       "mentions": 9
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 146,
+       "mentions": 27
+      }
+     ]
+    },
+    {
+     "id": "sample-3-3",
+     "slug": "sample-3-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 7,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 118,
+       "mentions": 28
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 170,
+       "mentions": 72
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 209,
+       "mentions": 125
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 174,
+       "mentions": 11
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 114,
+       "mentions": 99
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 146,
+       "mentions": 38
+      }
+     ]
+    },
+    {
+     "id": "sample-3-4",
+     "slug": "sample-3-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 118,
+       "mentions": 55
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 170,
+       "mentions": 37
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 209,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 174,
+       "mentions": 59
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 114,
+       "mentions": 26
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 146,
+       "mentions": 10
+      }
+     ]
+    },
+    {
+     "id": "sample-3-5",
+     "slug": "sample-3-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 118,
+       "mentions": 31
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 170,
+       "mentions": 7
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 209,
+       "mentions": 26
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 174,
+       "mentions": 11
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 114,
+       "mentions": 6
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 146,
+       "mentions": 16
+      }
+     ]
+    },
+    {
+     "id": "sample-3-6",
+     "slug": "sample-3-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 6,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 118,
+       "mentions": 5
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 170,
+       "mentions": 9
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 209,
+       "mentions": 32
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 174,
+       "mentions": 19
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 114,
+       "mentions": 21
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 146,
+       "mentions": 44
+      }
+     ]
+    },
+    {
+     "id": "sample-3-7",
+     "slug": "sample-3-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 118,
+       "mentions": 21
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 170,
+       "mentions": 5
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 209,
+       "mentions": 25
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 174,
+       "mentions": 23
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 114,
+       "mentions": 22
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 146,
+       "mentions": 20
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 44
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 36
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 24
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "news-example.kr",
+       "responses": 46
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 32
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 16
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "blog-example.kr",
+       "responses": 40
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 22
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 20
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 45
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 20
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 6
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 60
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 38
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 13
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 36
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 25
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "places-travel-attractions",
+   "name": "관광 명소",
+   "rows": [
+    {
+     "id": "sample-4-0",
+     "slug": "sample-4-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 156,
+       "mentions": 150
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 166,
+       "mentions": 122
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 170,
+       "mentions": 148
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 114,
+       "mentions": 45
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 133,
+       "mentions": 41
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 125,
+       "mentions": 103
+      }
+     ]
+    },
+    {
+     "id": "sample-4-1",
+     "slug": "sample-4-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 156,
+       "mentions": 79
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 166,
+       "mentions": 113
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 170,
+       "mentions": 45
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 114,
+       "mentions": 43
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 133,
+       "mentions": 76
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 125,
+       "mentions": 54
+      }
+     ]
+    },
+    {
+     "id": "sample-4-2",
+     "slug": "sample-4-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 156,
+       "mentions": 47
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 166,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 170,
+       "mentions": 89
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 114,
+       "mentions": 8
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 133,
+       "mentions": 42
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 125,
+       "mentions": 80
+      }
+     ]
+    },
+    {
+     "id": "sample-4-3",
+     "slug": "sample-4-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 7,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 156,
+       "mentions": 94
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 166,
+       "mentions": 17
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 170,
+       "mentions": 69
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 114,
+       "mentions": 69
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 133,
+       "mentions": 11
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 125,
+       "mentions": 94
+      }
+     ]
+    },
+    {
+     "id": "sample-4-4",
+     "slug": "sample-4-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 156,
+       "mentions": 85
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 166,
+       "mentions": 119
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 170,
+       "mentions": 122
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 114,
+       "mentions": 40
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 133,
+       "mentions": 68
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 125,
+       "mentions": 26
+      }
+     ]
+    },
+    {
+     "id": "sample-4-5",
+     "slug": "sample-4-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 6,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 156,
+       "mentions": 31
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 166,
+       "mentions": 96
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 170,
+       "mentions": 62
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 114,
+       "mentions": 30
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 133,
+       "mentions": 59
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 125,
+       "mentions": 22
+      }
+     ]
+    },
+    {
+     "id": "sample-4-6",
+     "slug": "sample-4-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 156,
+       "mentions": 37
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 166,
+       "mentions": 41
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 170,
+       "mentions": 45
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 114,
+       "mentions": 25
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 133,
+       "mentions": 16
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 125,
+       "mentions": 18
+      }
+     ]
+    },
+    {
+     "id": "sample-4-7",
+     "slug": "sample-4-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 156,
+       "mentions": 5
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 166,
+       "mentions": 31
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 170,
+       "mentions": 33
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 114,
+       "mentions": 10
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 133,
+       "mentions": 16
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 125,
+       "mentions": 16
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 37
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 25
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 22
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 43
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 22
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 9
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 50
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 42
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 27
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 37
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 18
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 5
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 39
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 37
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 26
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 55
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 21
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "products-baby-boardgames",
+   "name": "보드게임 및 퍼즐",
+   "rows": [
+    {
+     "id": "sample-5-0",
+     "slug": "sample-5-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 152,
+       "mentions": 95
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 140,
+       "mentions": 76
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 161,
+       "mentions": 85
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 163,
+       "mentions": 138
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 122,
+       "mentions": 53
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 176,
+       "mentions": 48
+      }
+     ]
+    },
+    {
+     "id": "sample-5-1",
+     "slug": "sample-5-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 152,
+       "mentions": 38
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 140,
+       "mentions": 100
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 161,
+       "mentions": 57
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 163,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 122,
+       "mentions": 32
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 176,
+       "mentions": 59
+      }
+     ]
+    },
+    {
+     "id": "sample-5-2",
+     "slug": "sample-5-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 152,
+       "mentions": 88
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 140,
+       "mentions": 43
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 161,
+       "mentions": 65
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 163,
+       "mentions": 76
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 122,
+       "mentions": 64
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 176,
+       "mentions": 80
+      }
+     ]
+    },
+    {
+     "id": "sample-5-3",
+     "slug": "sample-5-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 152,
+       "mentions": 42
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 140,
+       "mentions": 12
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 161,
+       "mentions": 129
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 163,
+       "mentions": 34
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 122,
+       "mentions": 44
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 176,
+       "mentions": 11
+      }
+     ]
+    },
+    {
+     "id": "sample-5-4",
+     "slug": "sample-5-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 152,
+       "mentions": 27
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 140,
+       "mentions": 20
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 161,
+       "mentions": 13
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 163,
+       "mentions": 114
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 122,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 176,
+       "mentions": 62
+      }
+     ]
+    },
+    {
+     "id": "sample-5-5",
+     "slug": "sample-5-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 6,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 152,
+       "mentions": 9
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 140,
+       "mentions": 10
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 161,
+       "mentions": 42
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 163,
+       "mentions": 34
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 122,
+       "mentions": 32
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 176,
+       "mentions": 70
+      }
+     ]
+    },
+    {
+     "id": "sample-5-6",
+     "slug": "sample-5-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 152,
+       "mentions": 34
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 140,
+       "mentions": 19
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 161,
+       "mentions": 72
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 163,
+       "mentions": 67
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 122,
+       "mentions": 21
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 176,
+       "mentions": 21
+      }
+     ]
+    },
+    {
+     "id": "sample-5-7",
+     "slug": "sample-5-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 152,
+       "mentions": 32
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 140,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 161,
+       "mentions": 14
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 163,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 122,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 176,
+       "mentions": 32
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 59
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 46
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 46
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "news-example.kr",
+       "responses": 27
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 22
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 17
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 53
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 46
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 12
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 54
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 40
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 9
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 55
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 17
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 8
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 55
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 43
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "services-financial-banks",
+   "name": "은행 및 뱅킹",
+   "rows": [
+    {
+     "id": "sample-6-0",
+     "slug": "sample-6-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 170,
+       "mentions": 93
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 158,
+       "mentions": 92
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 149,
+       "mentions": 22
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 140,
+       "mentions": 68
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 161,
+       "mentions": 58
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 209,
+       "mentions": 21
+      }
+     ]
+    },
+    {
+     "id": "sample-6-1",
+     "slug": "sample-6-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 6,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 170,
+       "mentions": 16
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 158,
+       "mentions": 34
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 149,
+       "mentions": 48
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 140,
+       "mentions": 140
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 161,
+       "mentions": 131
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 209,
+       "mentions": 46
+      }
+     ]
+    },
+    {
+     "id": "sample-6-2",
+     "slug": "sample-6-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 170,
+       "mentions": 95
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 158,
+       "mentions": 99
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 149,
+       "mentions": 64
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 140,
+       "mentions": 90
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 161,
+       "mentions": 134
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 209,
+       "mentions": 87
+      }
+     ]
+    },
+    {
+     "id": "sample-6-3",
+     "slug": "sample-6-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 170,
+       "mentions": 91
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 158,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 149,
+       "mentions": 99
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 140,
+       "mentions": 53
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 161,
+       "mentions": 122
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 209,
+       "mentions": 119
+      }
+     ]
+    },
+    {
+     "id": "sample-6-4",
+     "slug": "sample-6-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": null,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 170,
+       "mentions": 10
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 158,
+       "mentions": 43
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 149,
+       "mentions": 44
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 140,
+       "mentions": 7
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 161,
+       "mentions": 55
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 209,
+       "mentions": 145
+      }
+     ]
+    },
+    {
+     "id": "sample-6-5",
+     "slug": "sample-6-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 170,
+       "mentions": 30
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 158,
+       "mentions": 91
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 149,
+       "mentions": 45
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 140,
+       "mentions": 25
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 161,
+       "mentions": 37
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 209,
+       "mentions": 79
+      }
+     ]
+    },
+    {
+     "id": "sample-6-6",
+     "slug": "sample-6-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 170,
+       "mentions": 37
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 158,
+       "mentions": 5
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 149,
+       "mentions": 24
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 140,
+       "mentions": 48
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 161,
+       "mentions": 69
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 209,
+       "mentions": 85
+      }
+     ]
+    },
+    {
+     "id": "sample-6-7",
+     "slug": "sample-6-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 170,
+       "mentions": 5
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 158,
+       "mentions": 45
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 149,
+       "mentions": 10
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 140,
+       "mentions": 3
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 161,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 209,
+       "mentions": 19
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 42
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 31
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 13
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 51
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 16
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 10
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 59
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 32
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 29
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 41
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 40
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 16
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 51
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 50
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 9
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 43
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 27
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "software-ecommerce-platforms",
+   "name": "이커머스 플랫폼",
+   "rows": [
+    {
+     "id": "sample-7-0",
+     "slug": "sample-7-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": 6,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 151,
+       "mentions": 89
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 135,
+       "mentions": 92
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 155,
+       "mentions": 22
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 164,
+       "mentions": 18
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 177,
+       "mentions": 69
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 154,
+       "mentions": 68
+      }
+     ]
+    },
+    {
+     "id": "sample-7-1",
+     "slug": "sample-7-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 151,
+       "mentions": 58
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 135,
+       "mentions": 107
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 155,
+       "mentions": 57
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 164,
+       "mentions": 15
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 177,
+       "mentions": 59
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 154,
+       "mentions": 88
+      }
+     ]
+    },
+    {
+     "id": "sample-7-2",
+     "slug": "sample-7-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 151,
+       "mentions": 32
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 135,
+       "mentions": 58
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 155,
+       "mentions": 94
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 164,
+       "mentions": 130
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 177,
+       "mentions": 101
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 154,
+       "mentions": 46
+      }
+     ]
+    },
+    {
+     "id": "sample-7-3",
+     "slug": "sample-7-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 151,
+       "mentions": 39
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 135,
+       "mentions": 44
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 155,
+       "mentions": 14
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 164,
+       "mentions": 116
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 177,
+       "mentions": 71
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 154,
+       "mentions": 50
+      }
+     ]
+    },
+    {
+     "id": "sample-7-4",
+     "slug": "sample-7-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 7,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 151,
+       "mentions": 76
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 135,
+       "mentions": 34
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 155,
+       "mentions": 77
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 164,
+       "mentions": 99
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 177,
+       "mentions": 13
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 154,
+       "mentions": 82
+      }
+     ]
+    },
+    {
+     "id": "sample-7-5",
+     "slug": "sample-7-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 151,
+       "mentions": 85
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 135,
+       "mentions": 16
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 155,
+       "mentions": 18
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 164,
+       "mentions": 47
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 177,
+       "mentions": 51
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 154,
+       "mentions": 40
+      }
+     ]
+    },
+    {
+     "id": "sample-7-6",
+     "slug": "sample-7-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 151,
+       "mentions": 24
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 135,
+       "mentions": 27
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 155,
+       "mentions": 20
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 164,
+       "mentions": 49
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 177,
+       "mentions": 37
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 154,
+       "mentions": 41
+      }
+     ]
+    },
+    {
+     "id": "sample-7-7",
+     "slug": "sample-7-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 151,
+       "mentions": 21
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 135,
+       "mentions": 3
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 155,
+       "mentions": 3
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 164,
+       "mentions": 5
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 177,
+       "mentions": 33
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 154,
+       "mentions": 3
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 51
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 46
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 21
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 54
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 33
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 30
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 43
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 38
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 36
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "news-example.kr",
+       "responses": 48
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 23
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 9
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 24
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 11
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 8
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 58
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 58
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "activities-social",
+   "name": "사교 활동",
+   "rows": [
+    {
+     "id": "sample-8-0",
+     "slug": "sample-8-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 148,
+       "mentions": 88
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 115,
+       "mentions": 101
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 111,
+       "mentions": 72
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 168,
+       "mentions": 93
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 116,
+       "mentions": 45
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 140,
+       "mentions": 67
+      }
+     ]
+    },
+    {
+     "id": "sample-8-1",
+     "slug": "sample-8-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 6,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 148,
+       "mentions": 82
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 115,
+       "mentions": 101
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 111,
+       "mentions": 28
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 168,
+       "mentions": 39
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 116,
+       "mentions": 74
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 140,
+       "mentions": 48
+      }
+     ]
+    },
+    {
+     "id": "sample-8-2",
+     "slug": "sample-8-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": 7,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 148,
+       "mentions": 37
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 115,
+       "mentions": 9
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 111,
+       "mentions": 8
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 168,
+       "mentions": 18
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 116,
+       "mentions": 72
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 140,
+       "mentions": 41
+      }
+     ]
+    },
+    {
+     "id": "sample-8-3",
+     "slug": "sample-8-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 148,
+       "mentions": 118
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 115,
+       "mentions": 61
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 111,
+       "mentions": 27
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 168,
+       "mentions": 31
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 116,
+       "mentions": 22
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 140,
+       "mentions": 41
+      }
+     ]
+    },
+    {
+     "id": "sample-8-4",
+     "slug": "sample-8-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 148,
+       "mentions": 11
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 115,
+       "mentions": 42
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 111,
+       "mentions": 8
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 168,
+       "mentions": 56
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 116,
+       "mentions": 26
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 140,
+       "mentions": 34
+      }
+     ]
+    },
+    {
+     "id": "sample-8-5",
+     "slug": "sample-8-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 148,
+       "mentions": 19
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 115,
+       "mentions": 6
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 111,
+       "mentions": 27
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 168,
+       "mentions": 34
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 116,
+       "mentions": 19
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 140,
+       "mentions": 9
+      }
+     ]
+    },
+    {
+     "id": "sample-8-6",
+     "slug": "sample-8-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 148,
+       "mentions": 30
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 115,
+       "mentions": 26
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 111,
+       "mentions": 17
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 168,
+       "mentions": 38
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 116,
+       "mentions": 24
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 140,
+       "mentions": 28
+      }
+     ]
+    },
+    {
+     "id": "sample-8-7",
+     "slug": "sample-8-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 148,
+       "mentions": 30
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 115,
+       "mentions": 13
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 111,
+       "mentions": 27
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 168,
+       "mentions": 10
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 116,
+       "mentions": 11
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 140,
+       "mentions": 18
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "news-example.kr",
+       "responses": 47
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 39
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 26
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "shop-example.kr",
+       "responses": 57
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 38
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 36
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "blog-example.kr",
+       "responses": 35
+      },
+      {
+       "domain": "shop-example.kr",
+       "responses": 22
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 21
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 39
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 22
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 16
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "shop-example.kr",
+       "responses": 60
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 41
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 38
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "shop-example.kr",
+       "responses": 57
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 57
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "places-travel-mountains",
+   "name": "산 및 등산로",
+   "rows": [
+    {
+     "id": "sample-9-0",
+     "slug": "sample-9-0",
+     "name": "예시 브랜드 가",
+     "rank": 1,
+     "previous_rank": 8,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 162,
+       "mentions": 68
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 188,
+       "mentions": 85
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 197,
+       "mentions": 135
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 146,
+       "mentions": 72
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 144,
+       "mentions": 72
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 182,
+       "mentions": 182
+      }
+     ]
+    },
+    {
+     "id": "sample-9-1",
+     "slug": "sample-9-1",
+     "name": "예시 브랜드 나",
+     "rank": 2,
+     "previous_rank": 7,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 162,
+       "mentions": 126
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 188,
+       "mentions": 67
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 197,
+       "mentions": 26
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 146,
+       "mentions": 55
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 144,
+       "mentions": 144
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 182,
+       "mentions": 86
+      }
+     ]
+    },
+    {
+     "id": "sample-9-2",
+     "slug": "sample-9-2",
+     "name": "예시 브랜드 다",
+     "rank": 3,
+     "previous_rank": 4,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 162,
+       "mentions": 73
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 188,
+       "mentions": 79
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 197,
+       "mentions": 83
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 146,
+       "mentions": 74
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 144,
+       "mentions": 17
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 182,
+       "mentions": 55
+      }
+     ]
+    },
+    {
+     "id": "sample-9-3",
+     "slug": "sample-9-3",
+     "name": "예시 브랜드 라",
+     "rank": 4,
+     "previous_rank": 2,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 162,
+       "mentions": 52
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 188,
+       "mentions": 82
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 197,
+       "mentions": 47
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 146,
+       "mentions": 55
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 144,
+       "mentions": 44
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 182,
+       "mentions": 46
+      }
+     ]
+    },
+    {
+     "id": "sample-9-4",
+     "slug": "sample-9-4",
+     "name": "예시 브랜드 마",
+     "rank": 5,
+     "previous_rank": 3,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 162,
+       "mentions": 74
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 188,
+       "mentions": 104
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 197,
+       "mentions": 70
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 146,
+       "mentions": 42
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 144,
+       "mentions": 65
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 182,
+       "mentions": 71
+      }
+     ]
+    },
+    {
+     "id": "sample-9-5",
+     "slug": "sample-9-5",
+     "name": "예시 브랜드 바",
+     "rank": 6,
+     "previous_rank": 6,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 162,
+       "mentions": 71
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 188,
+       "mentions": 12
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 197,
+       "mentions": 106
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 146,
+       "mentions": 82
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 144,
+       "mentions": 37
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 182,
+       "mentions": 44
+      }
+     ]
+    },
+    {
+     "id": "sample-9-6",
+     "slug": "sample-9-6",
+     "name": "예시 브랜드 사",
+     "rank": 7,
+     "previous_rank": 5,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 162,
+       "mentions": 8
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 188,
+       "mentions": 42
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 197,
+       "mentions": 9
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 146,
+       "mentions": 18
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 144,
+       "mentions": 16
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 182,
+       "mentions": 20
+      }
+     ]
+    },
+    {
+     "id": "sample-9-7",
+     "slug": "sample-9-7",
+     "name": "예시 브랜드 아",
+     "rank": 8,
+     "previous_rank": 1,
+     "cells": [
+      {
+       "model_id": "sample-chatgpt",
+       "trials": 162,
+       "mentions": 5
+      },
+      {
+       "model_id": "sample-naver-briefing",
+       "trials": 188,
+       "mentions": 31
+      },
+      {
+       "model_id": "sample-naver-aitab",
+       "trials": 197,
+       "mentions": 36
+      },
+      {
+       "model_id": "sample-claude",
+       "trials": 146,
+       "mentions": 32
+      },
+      {
+       "model_id": "sample-gemini",
+       "trials": 144,
+       "mentions": 18
+      },
+      {
+       "model_id": "sample-google-aio",
+       "trials": 182,
+       "mentions": 20
+      }
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "model_id": "sample-chatgpt",
+     "domains": [
+      {
+       "domain": "blog-example.kr",
+       "responses": 41
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 22
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 17
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-briefing",
+     "domains": [
+      {
+       "domain": "community-example.kr",
+       "responses": 60
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 49
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 37
+      }
+     ]
+    },
+    {
+     "model_id": "sample-naver-aitab",
+     "domains": [
+      {
+       "domain": "blog-example.kr",
+       "responses": 57
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 45
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 29
+      }
+     ]
+    },
+    {
+     "model_id": "sample-claude",
+     "domains": [
+      {
+       "domain": "news-example.kr",
+       "responses": 27
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 10
+      },
+      {
+       "domain": "community-example.kr",
+       "responses": 7
+      }
+     ]
+    },
+    {
+     "model_id": "sample-gemini",
+     "domains": [
+      {
+       "domain": "portal-example.kr",
+       "responses": 54
+      },
+      {
+       "domain": "wiki-example.org",
+       "responses": 23
+      },
+      {
+       "domain": "blog-example.kr",
+       "responses": 14
+      }
+     ]
+    },
+    {
+     "model_id": "sample-google-aio",
+     "domains": [
+      {
+       "domain": "wiki-example.org",
+       "responses": 33
+      },
+      {
+       "domain": "portal-example.kr",
+       "responses": 15
+      },
+      {
+       "domain": "news-example.kr",
+       "responses": 12
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
