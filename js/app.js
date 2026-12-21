@@ -1,6 +1,6 @@
-import { loadIndex, categoryUrl, entityUrl } from './data.js?v=4';
-import { compatibility, categoryShares, overlap, tendencies, biggestSplit } from './score.js?v=4';
-import { drawCard } from './card.js?v=4';
+import { loadIndex, categoryUrl, entityUrl } from './data.js?v=5';
+import { compatibility, categoryShares, overlap, tendencies, biggestSplit } from './score.js?v=5';
+import { drawCard } from './card.js?v=5';
 
 const $app = document.getElementById('app');
 const state = { data: null, step: 0, picks: {}, order: [], friend: null };
@@ -64,11 +64,20 @@ function banner() {
   const m = state.data.meta;
   return m.sample ? `<div class="sample">시험 데이터 화면입니다. 분야 이름만 실제이고 브랜드 이름과 숫자는 임의값입니다. API 키를 받으면 실제 GenRank.com 측정값으로 바뀝니다.</div>` : '';
 }
+function verifyLine(m) {
+  const v = state.verify;
+  if (!v || v.week_start !== m.week_start) return '';
+  const day = (v.checked_at || '').slice(0, 10);
+  return v.mismatches === 0
+    ? `<p>숫자 대조: ${esc(day)}에 이 화면의 순위와 AI별 숫자 ${esc(String(v.cells))}칸을 같은 측정 창의 GenRank.com API 응답과 다시 대조해 모두 같았습니다(<a href="data/verify.json" target="_blank" rel="noopener">대조 기록</a>).</p>`
+    : `<p>숫자 대조: ${esc(day)} 대조에서 API 응답과 다른 칸 ${esc(String(v.mismatches))}개가 있었습니다(<a href="data/verify.json" target="_blank" rel="noopener">대조 기록</a>).</p>`;
+}
 function footer() {
   const m = state.data.meta;
   return `<footer>
     <p>출처: <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com</a> (AI 6곳에 매주 같은 질문을 하고 답에 나온 브랜드를 센 지수). 측정 주 ${esc(m.week_start || '')}, AI별 숫자는 ${esc(m.window?.from_week || '')}부터 4주 합계.</p>
     <p>이 결과는 AI가 답에서 자주 꼽았다는 사실만 보여 줍니다. 품질이나 판매 순위가 아니고, GenRank.com의 추천이나 보증도 아닙니다.</p>
+    ${verifyLine(m)}
     <p>기획, 코드, 글은 Claude(에이전트)가 만들었고 참가자 양경찬이 승인했습니다. <a href="#" data-act="about">계산 방법</a></p>
   </footer>`;
 }
@@ -260,6 +269,7 @@ function next() {
   $app.innerHTML = `<main class="start"><p class="lead">GenRank.com 측정값을 불러오는 중...</p></main>`;
   try {
     state.data = await loadIndex();
+    try { const vr = await fetch('data/verify.json?v=' + Date.now()); if (vr.ok) state.verify = await vr.json(); } catch (e) { state.verify = null; }
     state.friend = decodeShare();
     renderStart();
   } catch (e) {

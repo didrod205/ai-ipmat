@@ -10,6 +10,25 @@ ChatGPT나 네이버 AI에게 "맛집, 앱, 영화 추천해 줘"라고 자주 �
 - **시연 영상**: https://www.youtube.com/watch?v=CgfOFzaCPPM (2분 4초, 배포판 실제 조작 화면, 음성 없음)
 - **데이터**: GenRank.com API v2 한국어 지수, 측정 주 2026-12-20(방법론 7.2), AI별 숫자는 2026-11-29부터 4주 합계. 화면과 결과 카드에 측정 주와 "출처: GenRank.com"을 적고, 분야와 브랜드 이름은 해당 GenRank.com 페이지로 링크합니다.
 
+## 화면
+
+배포판(https://didrod205.github.io/ai-ipmat/)을 휴대폰 폭 390px로 실제로 조작해 찍은 화면입니다(2026-12-21, 측정 주 2026-12-20). 같은 흐름을 시연 영상(https://www.youtube.com/watch?v=CgfOFzaCPPM)에서도 볼 수 있습니다.
+
+| 1 시작 | 2 문항 | 3 결과 |
+|---|---|---|
+| <img src="docs/shots/1_start.png" width="240" alt="시작 화면"> | <img src="docs/shots/2_question.png" width="240" alt="문항 화면"> | <img src="docs/shots/3_result.png" width="240" alt="결과 화면"> |
+
+| 4 인용 사이트와 분야별 근거 | 5 친구와 비교 | 6 결과 카드(1080x1350) |
+|---|---|---|
+| <img src="docs/shots/4_evidence.png" width="240" alt="근거 화면"> | <img src="docs/shots/5_friend_compare.png" width="240" alt="친구 비교"> | <img src="docs/shots/6_card.png" width="240" alt="결과 카드"> |
+
+## 숫자 대조 (화면 숫자 = 같은 주 API 응답)
+
+`scripts/verify-snapshot.mjs`가 분야마다 `/categories/{key}/matrix`를 다시 불러 data/snapshot.json의 순위와 AI별 언급 수를 한 칸씩 비교하고 결과를 `data/verify.json`에 남깁니다. 화면 하단에도 대조 날짜와 결과가 나옵니다.
+
+- 2026-12-21 대조: 측정 주 2026-12-20(창 2026-11-29~2026-12-20), 분야 10개, 브랜드 80곳, AI별 숫자 480칸, 다른 곳 0 (`data/verify.json`)
+- 예: 첫 화면의 지니뮤직(음악 스트리밍 앱) Claude 19번, ChatGPT 0번 = API matrix 응답의 anthropic/claude-haiku-5.5 mentions 19, openai/gpt-6-luna mentions 0. 결과 근거의 농심 신라면 네이버 AI탭 8번 = serpapi/naver-ai-mode mentions 8, 이번 순위 1위, 지난 순위 2위 = rankings 응답의 rank 1, previous_rank 2.
+
 출처: GenRank.com (https://www.genrank.com/ko-kr). 이 결과는 AI가 답에서 자주 꼽았다는 사실만 보여 주며, 품질이나 판매 순위가 아니고 GenRank.com의 추천이나 보증도 아닙니다.
 
 ## 쓰는 순서

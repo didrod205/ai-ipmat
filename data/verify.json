@@ -1,0 +1,13 @@
+{
+ "checked_at": "2026-12-21T02:12:37.813Z",
+ "week_start": "2026-12-20",
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "categories": 10,
+ "brands": 80,
+ "cells": 480,
+ "mismatches": 0,
+ "details": []
+}
