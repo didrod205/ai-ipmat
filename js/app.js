@@ -11,6 +11,7 @@ export const josa = (name, pair) => {
   const ch = String(name).trim().slice(-1); const code = ch.charCodeAt(0);
   const has = code >= 0xAC00 && code <= 0xD7A3 && (code - 0xAC00) % 28 !== 0;
   const [a, b] = pair.split('/');
+  if (pair === '로/으로' && has && (code - 0xAC00) % 28 === 8) return name + a;
   return name + (has ? b : a);
 };
 
@@ -41,6 +42,24 @@ function decodeShare() {
   return { picks, sameWeek, topName: top ? top.name : null };
 }
 
+// 재방문: 고른 내용과 결과를 측정 주별로 이 브라우저(localStorage)에만 저장
+const STORE = 'ipmat.history.v1';
+function loadHistory() { try { return JSON.parse(localStorage.getItem(STORE)) || []; } catch { return []; } }
+function saveResult(res) {
+  try {
+    const w = state.data.meta.week_start;
+    const h = loadHistory().filter(x => x.week !== w);
+    h.push({ week: w, picks: state.picks, ranking: res.ranking.map(r => ({ name: r.name, model_id: r.model_id, score: r.score })), savedAt: new Date().toISOString() });
+    h.sort((a, b) => a.week.localeCompare(b.week));
+    localStorage.setItem(STORE, JSON.stringify(h.slice(-12)));
+  } catch { }
+}
+const sortRank = e => (e && e.ranking.sort((a, b) => b.score - a.score), e);
+function previousEntry() { const w = state.data.meta.week_start; return sortRank(loadHistory().filter(x => x.week < w).pop() || null); }
+function thisWeekEntry() { const w = state.data.meta.week_start; return sortRank(loadHistory().find(x => x.week === w) || null); }
+function nextWeek(w) { if (!w) return ''; const d = new Date(w + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); return d.toISOString().slice(0, 10); }
+function usablePicks(picks) { const out = {}; for (const c of state.data.categories) { const id = picks?.[c.key]; if (id && c.rows.some(r => r.id === id)) out[c.key] = id; } return out; }
+
 function banner() {
   const m = state.data.meta;
   return m.sample ? `<div class="sample">시험 데이터 화면입니다. 분야 이름만 실제이고 브랜드 이름과 숫자는 임의값입니다. API 키를 받으면 실제 GenRank.com 측정값으로 바뀝니다.</div>` : '';
@@ -63,10 +82,21 @@ function renderStart() {
     <h1>내 입맛은<br>어느 AI와 닮았을까?</h1>
     <p class="lead">좋아하는 브랜드를 ${d.categories.length}개 분야에서 하나씩 고르면, AI 6곳이 지난 4주 동안 실제로 답에서 꼽은 횟수와 맞춰 나와 가장 닮은 AI를 찾아 드립니다. 다음에 추천을 물을 땐 그 AI에게.</p>
     <div class="chips">${ai}</div>
+    ${revisitBlock()}
     ${f ? `<div class="friend">친구 결과가 도착했어요. 친구는 <b>${esc(f.topName || '?')}</b>${f.topName ? josa(f.topName,'와/과').slice(f.topName.length) : '와'} 가장 닮았어요.${f.sameWeek ? ' 나도 해 보고 몇 개가 같은지 비교해 보세요.' : ' (지난 측정 주 결과라 고른 브랜드 비교는 빠집니다.)'}</div>` : ''}
     <button class="primary" data-act="go">${f ? '나도 해 보고 비교하기' : '시작하기'}</button>
     <p class="meta">${d.categories.length}문항, 1분 안팎. 로그인 없음. 고른 내용은 이 브라우저 밖으로 보내지 않습니다.</p>
   </main>${footer()}`;
+}
+
+function revisitBlock() {
+  const prev = previousEntry(), cur = thisWeekEntry(), w = state.data.meta.week_start;
+  if (cur) return `<div class="revisit"><p><b>이번 측정(${esc(w)}) 내 결과</b> ${esc(cur.ranking[0].name)} ${cur.ranking[0].score}점</p><button class="secondary" data-act="replay">내 결과 다시 보기</button><p class="meta">다음 측정 주는 ${esc(nextWeek(w))}(일)부터예요. 측정이 끝나면 같은 고름으로 궁합이 어떻게 바뀌었는지 볼 수 있어요.</p></div>`;
+  if (prev) {
+    const n = Object.keys(usablePicks(prev.picks)).length;
+    return `<div class="revisit new"><p><b>새 측정이 나왔어요.</b> 지난번(${esc(prev.week)}) 내 결과는 ${esc(prev.ranking[0].name)} ${prev.ranking[0].score}점이었어요.</p>${n >= 3 ? `<button class="primary" data-act="remeasure">같은 고름으로 이번 주 궁합 재측정</button>` : '<p class="meta">이번 주 보기에 지난번 고른 곳이 3곳 미만이라 새로 골라야 해요.</p>'}</div>`;
+  }
+  return '';
 }
 
 function renderQuestion() {
@@ -100,6 +130,13 @@ function renderResult() {
   }
   const top = res.ranking[0], low = res.ranking[res.ranking.length - 1];
   state.result = res;
+  const prevE = previousEntry();
+  saveResult(res);
+  let change = '';
+  if (prevE) {
+    const rows = res.ranking.map(r => { const p = prevE.ranking.find(x => x.model_id === r.model_id || x.name === r.name); const dlt = p ? r.score - p.score : null; return `<li><span>${esc(r.name)}</span><span class="dl">${p ? p.score : '-'} → <b>${r.score}</b> ${dlt == null ? '' : dlt > 0 ? `<i class="up">+${dlt}</i>` : dlt < 0 ? `<i class="down">${dlt}</i>` : '<i>0</i>'}</span></li>`; }).join('');
+    change = `<section class="change"><h3>지난 측정 대비 내 궁합 변화</h3><p class="lead small">${esc(prevE.week)} 측정 때는 ${esc(prevE.ranking[0].name)}, 이번 ${esc(state.data.meta.week_start)} 측정은 ${esc(top.name)}${prevE.ranking[0].name === top.name ? ' 그대로예요.' : josa(top.name, '로/으로').slice(top.name.length) + ' 바뀌었어요.'}</p><ul class="delta">${rows}</ul></section>`;
+  }
   const topCit = new Map();
   for (const p of res.per) {
     const c = (p.cat.citations || []).find(x => x.model_id === top.model_id);
@@ -135,10 +172,11 @@ function renderResult() {
       <button class="ghost" data-act="restart">다시 하기</button>
     </div>
     <p class="toast" id="toast" hidden></p>
+    ${change}
     ${cmp}
     ${cits.length ? `<section><h3>${esc(josa(top.name,'가/이'))} 이 분야들에서 많이 인용한 곳</h3><p class="lead small">${cits.map(c => `${esc(c[0])} (${c[1]}개 답)`).join(', ')}. ${esc(top.name)}에게 물을 때 답의 근거가 되는 사이트입니다.</p></section>` : ''}
     <section><h3>분야별 근거</h3><ul class="evidence">${evidence}</ul></section>
-    <section class="again"><p>GenRank.com 측정은 매주 일요일에 새로 나옵니다. 다음 주에 다시 하면 닮은 AI가 바뀌어 있을 수 있어요.</p></section>
+    <section class="again"><p><b>다음 측정 주 ${esc(nextWeek(state.data.meta.week_start))}(일)부터.</b> AI 답은 매주 바뀌어요. 고른 내용은 이 브라우저에만 저장해 두니, 측정이 끝난 뒤 다시 열면 같은 고름으로 바로 재측정하고 이번 결과와 비교해 보여 드려요.</p></section>
   </main>${footer()}`;
 }
 
@@ -175,6 +213,8 @@ $app.addEventListener('click', async e => {
   else if (act === 'skip') { delete state.picks[state.data.categories[state.step].key]; next(); }
   else if (act === 'back') { state.step = Math.max(0, state.step - 1); renderQuestion(); }
   else if (act === 'restart') { state.step = 0; state.picks = {}; renderStart(); }
+  else if (act === 'replay') { const c = thisWeekEntry(); state.picks = usablePicks(c.picks); renderResult(); window.scrollTo(0, 0); }
+  else if (act === 'remeasure') { const p = previousEntry(); state.picks = usablePicks(p.picks); renderResult(); window.scrollTo(0, 0); }
   else if (act === 'about') { renderAbout(); window.scrollTo(0, 0); }
   else if (act === 'home') { state.result ? renderResult() : renderStart(); }
   else if (act === 'link') {
